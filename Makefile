@@ -4,7 +4,6 @@ CC = gcc
 CFLAGS = -Wall -Wextra -Werror
 
 SRCS = ft_printf.c \
-       ft_handleformat.c \
        ft_putchar.c \
        ft_putstr.c \
        ft_putnbr.c \
